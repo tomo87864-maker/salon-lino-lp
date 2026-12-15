@@ -814,9 +814,19 @@ button, input, select, textarea { font: inherit; color: inherit; letter-spacing:
   * { transition-duration: 0.01ms !important; }
 }
 /* ヘッダー・フッターのロゴサイズ調整 */
-.header-logo img,
+.site-header {
+  min-height: 84px !important;
+}
+.header-inner {
+  min-height: 84px !important;
+}
+.header-logo img {
+  height: 76px !important;
+  width: auto !important;
+  max-height: none !important;
+}
 .footer-logo img {
-  height: 68px !important;
+  height: 96px !important;
   width: auto !important;
   max-height: none !important;
 }
