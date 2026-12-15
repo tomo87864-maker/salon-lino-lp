@@ -813,3 +813,10 @@ button, input, select, textarea { font: inherit; color: inherit; letter-spacing:
   .fade-in { opacity: 1; transform: none; transition: none; }
   * { transition-duration: 0.01ms !important; }
 }
+/* ヘッダー・フッターのロゴサイズ調整 */
+.header-logo img,
+.footer-logo img {
+  height: 68px !important;
+  width: auto !important;
+  max-height: none !important;
+}
